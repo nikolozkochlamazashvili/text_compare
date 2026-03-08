@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ტექსტის შედარება</title>
+    <link rel="icon" type="image/png" href="./imgs/title_logo.png" />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <header>
+        <img class="chevrons" src="./imgs/chevrons-left.svg" alt="" />
+
+        <img src="./imgs/logo.svg" alt="ENGRAM Logo" class="logo" />
+        <nav>
+          <ul>
+            <li class="li1"><img src="./imgs/Frame 325.svg" alt="" /></li>
+            <li class="marked">
+              <img class="top" src="./imgs/Vector 6.svg" alt="" />
+              <div class="shedareba">
+                <img src="./imgs/Frame 100.svg" alt="" />
+              </div>
+
+              <img class="bottom" src="./imgs/Vector 7.svg" alt="" />
+            </li>
+            <div class="list-container">
+              <li class="li3"><img src="./imgs/Frame 99.svg" alt="" /></li>
+              <li class="li4"><img src="./imgs/Frame 98.svg" alt="" /></li>
+              <li class="li5"><img src="./imgs/Frame 102.svg" alt="" /></li>
+            </div>
+          </ul>
+        </nav>
+        <div class="line"></div>
+        <div class="user">
+          <img src="./imgs/Frame 329.svg" alt="" />
+          <img src="./imgs/dots-menu.svg" alt="" />
+        </div>
+      </header>
+      <div class="right-container">
+        <div class="textis-shedareba">
+          <img src="./imgs/Frame 100(resp).svg" alt="" />
+        </div>
+        <div class="page-header">
+          <div class="left-div">
+            <select id="lang">
+              <option value="ka" selected>ქართული</option>
+              <option value="en">English</option>
+            </select>
+            <div class="input">
+              <input type="checkbox" id="checkbox" />
+              <label for="checkbox">ფორმატის შენარჩუნება</label>
+            </div>
+          </div>
+          <button type="button" class="button-1">
+            <img src="./imgs/Group.svg" alt="" />
+            <p>ახლის გახსნა</p>
+          </button>
+        </div>
+        <div class="textbox-container">
+          <div class="top-div">
+            <form class="form" id="form">
+              <div class="left-text">
+                <div
+                  contenteditable="true"
+                  class="textarea"
+                  id="text-1"
+                  data-placeholder="დაიწყე წერა..."
+                ></div>
+              </div>
+              <div class="arrows">
+                <img src="./imgs/Arrow.svg" alt="" />
+              </div>
+              <div class="right-text">
+                <div
+                  contenteditable="true"
+                  class="textarea"
+                  id="text-2"
+                  data-placeholder="დაიწყე წერა..."
+                ></div>
+              </div>
+            </form>
+          </div>
+          <button class="compare" id="compare">შედარება</button>
+        </div>
+      </div>
+    </div>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
